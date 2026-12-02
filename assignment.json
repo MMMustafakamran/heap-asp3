@@ -21,7 +21,7 @@
  "report": {
   "style": "status",
   "h1": "Agent Spec",
-  "title": "Agent Spec (React Native) status",
+  "title": "Agent Spec (Angular) status",
   "quickstartHeading": "Quickstart",
   "quickstartHeader": [
    "Frontend",
