@@ -4,31 +4,43 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Open Generative UI page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "So this one's the Open Generative UI page, Agent Spec on Angular, and it's not working right."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page only shows the frontend config, the runtime side is never shown."
+   "text": "Umm, the page only shows the frontend config, the runtime side is never shown."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So here's my project, code's from the page."
   },
   {
    "at": "added",
-   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+   "text": "This runtime server isn't on the page, I had to add it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for three filter buttons, it should render a sandboxed UI in the chat, but umm, nothing renders, just text."
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to build three filter buttons right in the chat."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's thinking, taking a bit."
+  },
+  {
+   "at": "result",
+   "text": "No UI, just text."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page says the agent streams a sandboxed UI into the chat. Nothing shows up. The runtime option is never shown, and Agent Spec drops the tools anyway, so the agent can't build the UI."
+   "text": "So the page says the agent streams a sandboxed UI into the chat, and nothing shows, just text. The runtime option is never shown, and Agent Spec drops the tools anyway, so the agent can't build the UI."
   },
   {
    "at": "+",
-   "text": "So this needs a fix, kindly check it."
+   "text": "So, umm, worth a look when you get a chance."
   }
  ]
 }

@@ -4,31 +4,43 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Headless Interrupts page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Ok so I'm on the Headless Interrupts page for Agent Spec with Angular, reporting an issue on it."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page needs a backend that sends an interrupt, and uh, none is given for Agent Spec."
+   "text": "The page needs a backend that sends an interrupt, and, umm, it never gives one for Agent Spec."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is the app, I copied the doc's code in."
   },
   {
    "at": "added",
-   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+   "text": "And this runtime server, I wrote that myself, the page doesn't have it."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to ship the ticket, approve and reject should show up, but they never do."
+   "text": "Alright, let's try it out."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to ship a ticket to production."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, let's give it a sec."
+  },
+  {
+   "at": "result",
+   "text": "So it just replies with text, and the approve and reject buttons never show."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page says the agent store holds the pending decision. Nothing ever shows. There's no Agent Spec interrupt backend, and the ticketing agent isn't registered anywhere."
+   "text": "Basically, the page says the agent store holds the pending decision, but nothing ever shows up. There's no Agent Spec backend that sends an interrupt, uh, and the ticketing agent isn't registered anywhere."
   },
   {
    "at": "+",
-   "text": "So yeah, kindly check this and fix it."
+   "text": "Anyway, that's what I found here, please take a look."
   }
  ]
 }

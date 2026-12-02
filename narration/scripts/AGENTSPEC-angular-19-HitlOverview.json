@@ -4,31 +4,43 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the HITL Overview page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Alright, this is the HITL Overview page for Agent Spec on Angular, and, umm, I've got a problem to report here."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says the decision goes back to the agent, but there's no Agent Spec client tool anywhere."
+   "text": "So it says the decision goes back to the agent, but, uh, it never shows an Agent Spec client tool."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the Angular code is copied straight from the page."
   },
   {
    "at": "added",
-   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+   "text": "And this runtime server, umm, the page doesn't give it, so I had to add it myself."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to delete the staging database, it should show the approval card, but umm, no card shows up, the agent just replies in text."
+   "text": "Right, let's give it a go."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to get my approval before it deletes the staging database."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's thinking."
+  },
+  {
+   "at": "result",
+   "text": "And, yeah, no approval card shows up, the agent just says in text it can't use the tool."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page says an approval card shows and approve continues the run. No card ever shows. Tools registered in the browser never reach the Agent Spec agent, it needs a client tool in the agent config, and this page never shows one."
+   "text": "So basically, the page promises an approval card, but none shows. Browser tools never reach the Agent Spec agent, it needs a client tool in the agent config, and, uh, the page never shows one."
   },
   {
    "at": "+",
-   "text": "That's what's breaking here, kindly have it fixed."
+   "text": "So yeah, that one needs a proper look."
   }
  ]
 }

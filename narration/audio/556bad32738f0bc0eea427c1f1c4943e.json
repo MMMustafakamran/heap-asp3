@@ -1,0 +1,9 @@
+{
+ "text": "Basically, the page says the agent store holds the pending decision, but nothing ever shows up. There's no Agent Spec backend that sends an interrupt, uh, and the ticketing agent isn't registered anywhere.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.211,
+ "file": "556bad32738f0bc0eea427c1f1c4943e.mp3",
+ "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+ "at": "notepad"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the page says a decision panel shows when the agent pauses. Nothing shows. The page has no Agent Spec agent that pauses, and Agent Spec doesn't send interrupts at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.981,
+ "file": "3f685d3862c51b03e386cbe3619ea967.mp3",
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "at": "notepad"
+}

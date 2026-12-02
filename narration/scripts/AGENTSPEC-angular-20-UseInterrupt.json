@@ -4,31 +4,43 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Pausing the Agent for Input page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Alright, this is the Pausing the Agent for Input page, Agent Spec on Angular, and umm, there's a problem here."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says when the backend agent pauses, but it never shows an Agent Spec agent that pauses."
+   "text": "So the page talks about the backend agent pausing, but it never shows an Agent Spec agent that pauses."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the doc's code is in it."
   },
   {
    "at": "added",
-   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+   "text": "This runtime server wasn't on the page, I had to add it myself."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked it to ship the release, it should show the decision panel, but no panel shows, just a text reply."
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to ship the release."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "result",
+   "text": "And yeah, it just answers in text, uh, no approve or reject panel ever shows up."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page says the panel shows when the agent pauses. Nothing shows. There's no Agent Spec backend that pauses on the page, and Agent Spec agents don't send interrupts at all."
+   "text": "So basically, the page says a decision panel shows when the agent pauses. Nothing shows. The page has no Agent Spec agent that pauses, and Agent Spec doesn't send interrupts at all."
   },
   {
    "at": "+",
-   "text": "So umm, this one needs fixing, please look into it."
+   "text": "So yeah, that one needs looking at."
   }
  ]
 }

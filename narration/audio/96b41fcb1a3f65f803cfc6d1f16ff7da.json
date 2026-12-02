@@ -1,0 +1,9 @@
+{
+ "text": "And, yeah, no approval card shows up, the agent just says in text it can't use the tool.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.641,
+ "file": "96b41fcb1a3f65f803cfc6d1f16ff7da.mp3",
+ "clip": "AGENTSPEC-angular-19-HitlOverview",
+ "at": "result"
+}
