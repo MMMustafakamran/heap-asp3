@@ -170,7 +170,7 @@ export class SourceCode {
   protected readonly language = computed(() => languageForPath(this.path()));
   protected readonly ideUri = computed(() => {
     const p = this.path();
-    const base = 'c:/Users/dynamic computer/Desktop/work/FIQROS/optimized-malaika/ag2-angular';
+    const base = '.'; // CHANGED: repo-relative (the template carried a personal absolute path)
     const fullPath = p.startsWith('backend/') ? `${base}/${p}` : `${base}/frontend/${p}`;
     return `vscode://file/${fullPath}`;
   });

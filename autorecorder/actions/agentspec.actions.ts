@@ -30,7 +30,7 @@ import { waitStep } from '../core/ui-log';
 // ---------------------------------------------------------------------------------------------
 
 export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE } = loadFindings();
-// Doc step highlights these before the IDE (no KNOWN_ISSUE set in this repo, so the skip list is empty).
+// Doc step highlights these before the IDE; level-2 pages (KNOWN_ISSUE: A2UI) are skipped.
 registerDocEvidence(FINDING_EVIDENCE, { skip: KNOWN_ISSUE });
 
 const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
@@ -56,6 +56,7 @@ function pageStatus(id: string): string {
 async function writeFinding(page: Page, id: string, config: Parameters<PageActionHandler>[1]): Promise<void> {
   const st = pageStatus(id);
   if (!st.includes('❌') && !st.includes('⚠')) return; // ✅ take: no Notepad
+  if (KNOWN_ISSUE.has(id)) return; // level 2 (already reported): the clip ends after the demo, no Notepad
   await writeFindingNote(page, FINDING_NOTES[id], `finding-${config.id}.txt`);
 }
 

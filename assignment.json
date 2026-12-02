@@ -16,7 +16,7 @@
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
-  "packageManager": "npm 11 (Node 26.7.0)"
+  "packageManager": "npm 12 (Node 26.7.0)"
  },
  "report": {
   "style": "status",
@@ -904,6 +904,7 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [
+    11,
     18
    ],
    "block": null,
@@ -915,7 +916,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: `searchOrders` is never defined (TS2304)."
+    "Note: `searchOrders` is never defined (TS2304). The CopilotKit-agent path of the same handler doesn't reach Agent Spec (the run's tools are dropped)."
    ],
    "links": [
     {
