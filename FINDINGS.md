@@ -1,0 +1,83 @@
+# FINDINGS: Agent Spec, Angular
+
+Open doc defects on the Angular section of the Agent Spec docs. Built 2026-12-02 without a local probe (owner): statuses are anchored on the QA team's testing doc (Openspec (Angular) table); pages with no team row are set from the rendered doc and the published adapter source (`ag_ui_agentspec` 0.2.0), plus direct requests to the harness agent server. To be confirmed by the first CI run.
+
+Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 1.91.0, @angular/core 22 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2, fastapi 0.165.0 (backend/uv.lock, Python 3.13) · Node 26.7.0, npm 12 · Windows 11 Pro · docs https://docs.copilotkit.ai/angular/agent-spec, snapshot 2026-12-02
+
+**Adapter behaviour behind most entries below.** `AgentSpecAgent.run` hands the runtimes only `RunAgentInput.messages` (`runtimes/langgraph_runner.py`, `runtimes/wayflow_runner.py`); `tools`, `context` and `state` are never read, and `message_content.content_to_text` keeps only text parts. Checked on the harness server (`POST 8371/langgraph/` with a `requestApproval` tool, a context entry and `state.priority = "high"`): the agent answered "NO TOOL. I can't see the app state, so I don't know your name or the priority." Agent Spec tools must be declared in the Agent Spec config (`ClientTool` / `ServerTool`; LangGraph page: "Frontend tools (Agent Spec `ClientTool`) run in the browser"); no Angular page shows one.
+
+## Dev blockers
+
+### [Headless UI](https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/headless-ui)
+
+**#10 With today's packages the page's `runAgent({ agent })` line fails to compile.**
+- **Doc:** `await this.copilotKit.core.runAgent({ agent });`
+- **Error:** `ng serve` / `tsc -p tsconfig.app.json`: `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries` (checked locally 2026-12-02).
+- **Cause:** `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2 exactly, while `@copilotkit/core` 1.91.0 (what the quickstart's unversioned install gives today) uses 1.0.5, so two `AbstractAgent` types meet on this line.
+- **Confirmed by harness:** a HARNESS cast (`agent: agent as any`) on that line lets the rest of the app compile.
+
+### [HITL Overview](https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop)
+
+**#2 The decision tool never reaches the Agent Spec agent, and no Agent Spec `ClientTool` is given.**
+- **Doc:** "There is no handler. CopilotKit supplies one that waits for respond, returns the decision to the agent, and continues the run." The page registers `requestApproval` with `registerHumanInTheLoop` only.
+- **Result (expected):** the approval card never appears; the agent answers in text. The tool is sent in the run's `tools`, which the adapter drops; the page never shows the `ClientTool` an Agent Spec agent needs.
+
+### [MCP Apps](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/mcp-apps)
+
+**#3 The MCP app tools never reach the Agent Spec agent.**
+- **Doc:** "MCP resource and tool requests travel through the selected AG-UI agent."
+- **Result (expected):** no MCP app renders; the agent answers in text. The runtime's MCP Apps middleware adds the server's UI tools to the run's `tools` (`@ag-ui/mcp-apps-middleware`), which the Agent Spec adapter drops. The page also never names an MCP app server (the runtime `mcpApps` config is only in the Copilot Runtime guide; harness: the public Excalidraw MCP server).
+
+### [Open Generative UI](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/open-generative-ui)
+
+**#4 Only the frontend config is shown; the runtime `openGenerativeUI` flag is never shown, and the Agent Spec agent never gets the UI tool.**
+- **Doc:** "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer." and `provideCopilotKit({ …, openGenerativeUI: { sandboxFunctions: [setDashboardFilter] } })`.
+- **Result (expected):** no sandbox iframe appears, only text. The runtime option that turns the middleware on is never shown or linked (same defect as on the Google Antigravity Angular page, confirmed there by CI), and its tool would travel in the run's `tools`, which Agent Spec drops.
+
+### [Shared State](https://docs.copilotkit.ai/angular/agent-spec/shared-state)
+
+**#5 The agent never sees state written with `agent.setState`.**
+- **Doc:** "Click Mark high priority, then ask the agent for the current priority. It answers "high"."
+- **Result (expected):** the panel shows `Priority: high`, but the agent can't tell the priority. The adapter never reads `RunAgentInput.state`; the page has no Agent Spec note (the React Native Agent Spec pages say shared state is not available for Agent Spec).
+
+### [Agent Read-Only Context](https://docs.copilotkit.ai/angular/agent-spec/shared-state/agent-readonly)
+
+**#6 `connectAgentContext` values never reach the Agent Spec agent.**
+- **Doc:** "Use connectAgentContext for values such as the signed-in user's name, selected record, timezone, or current screen."
+- **Result (expected):** asked for the name, timezone and selected record, the agent doesn't know them. The adapter never reads `RunAgentInput.context`.
+
+### [Pausing the Agent for Input](https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop/useInterrupt)
+
+**#7 No Agent Spec backend that pauses is shown, and Agent Spec emits no interrupts.**
+- **Doc:** "When the backend agent pauses for input, injectInterrupt gives you a typed controller for the pending decision." and `injectInterrupt<ReviewRequest>("default")`.
+- **Result (expected):** the `default` agent (the LangGraph page's Agent Spec agent) never pauses, so the panel never appears. The adapter has no interrupt path; the React Native HITL page says "Agent Spec agents have no interrupts".
+
+### [Headless Interrupts](https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop/headless)
+
+**#8 No Agent Spec interrupt backend is shown, and the `ticketing` agent is registered nowhere.**
+- **Doc:** "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision." and `injectAgentStore("ticketing")`.
+- **Result (expected):** no pending decision ever appears; Approve / Reject never show. Harness: `ticketing` mapped to the LangGraph page's agent (`CHANGED:` in `frontend/server.ts`).
+
+### [A2UI](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/a2ui)
+
+**#9 No backend configuration for Agent Spec (already reported by the team).**
+- **Doc:** `a2ui: { catalog: productCatalog, … }`; "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning."
+- **Result (expected):** no A2UI surface renders. `productCatalog` is never defined (harness: `basicCatalog`), and the runtime's A2UI middleware works through the `render_a2ui` tool and the catalog schema in `context`, both of which the Agent Spec adapter drops.
+
+## Minor notes
+
+- #1 Quickstart: the "Connect the selected agent backend" step is a callout only; the linked Copilot Runtime guide shows a Next.js route and sends Express / Node users back to the quickstart. No Node runtime server and no Agent Spec agent on the page (harness: `frontend/server.ts`, `ADDED:`, with an `HttpAgent` to the LangGraph page's `backend/app.py`). `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
+- #11 Frontend Tools, Components as Tools, Tool Call Rendering, WebMCP: the tools are registered in the browser only and no page gives the Agent Spec `ClientTool` the agent needs; Components as Tools says "nothing changes in your agent". The adapter drops the run's `tools` (see above), so the agent may answer in text instead of calling the tool. Team ✅; to be confirmed by CI.
+- #12 Multimodal Attachments: no Agent Spec note; `content_to_text` drops image / file parts ("Skipping non-text … content part"), so the agent may answer without seeing the attachment. Team ✅; to be confirmed by CI.
+- #13 Agent Spec LangGraph / WayFlow: `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`); the UI step is the Next.js starter (`pnpm dev`, `http://localhost:3000`) on an Angular page.
+- #14 Voice: the backend setup link leads to the React voice page; `transcriptionService` moves to the Angular runtime as is.
+- #15 Headless Threads: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence.
+- #16 Threads Drawer: needs CopilotKit Intelligence (threads license).
+- #17 Prebuilt Components: the page's `AppComponent` mounts `copilot-popup` and `copilot-sidebar` together; `agentId="support"` is used without saying it must be registered in the runtime.
+- #18 WebMCP: `searchOrders` is never defined (TS2304).
+- Frontend Tools: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined. Components as Tools: no imports and no host component.
+- Tool Call Rendering: the handler fetches `/api/weather`, a placeholder the page doesn't provide.
+- MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
+- "Next steps" links drop `/agent-spec` (e.g. `/angular/prebuilt-components`).
+
+## Build-only

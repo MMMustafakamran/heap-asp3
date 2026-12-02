@@ -1,0 +1,30 @@
+{
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "page": "agent-readonly",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Agent Read-Only Context page for Agent Spec with Angular, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "So this is the problem, the page says the agent gets values like the user's name and timezone, but uh, Agent Spec never receives them."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for my name and timezone, it should know them from the context, but the agent says it doesn't know."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says the context goes to the agent on every run. With Agent Spec the adapter drops the context, so the agent never sees it, and the page gives no Agent Spec setup."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, please take a look and fix this."
+  }
+ ]
+}

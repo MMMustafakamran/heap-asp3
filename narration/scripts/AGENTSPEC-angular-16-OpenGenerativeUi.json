@@ -1,0 +1,34 @@
+{
+ "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+ "page": "open-generative-ui",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Open Generative UI page for Agent Spec with Angular, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "So this is the problem, the page only shows the frontend config, the runtime side is never shown."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for three filter buttons, it should render a sandboxed UI in the chat, but umm, nothing renders, just text."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says the agent streams a sandboxed UI into the chat. Nothing shows up. The runtime option is never shown, and Agent Spec drops the tools anyway, so the agent can't build the UI."
+  },
+  {
+   "at": "+",
+   "text": "So this needs a fix, kindly check it."
+  }
+ ]
+}

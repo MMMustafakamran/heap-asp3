@@ -1,0 +1,34 @@
+{
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "page": "use-interrupt",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Pausing the Agent for Input page for Agent Spec with Angular, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "So this is the problem, the page says when the backend agent pauses, but it never shows an Agent Spec agent that pauses."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked it to ship the release, it should show the decision panel, but no panel shows, just a text reply."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says the panel shows when the agent pauses. Nothing shows. There's no Agent Spec backend that pauses on the page, and Agent Spec agents don't send interrupts at all."
+  },
+  {
+   "at": "+",
+   "text": "So umm, this one needs fixing, please look into it."
+  }
+ ]
+}

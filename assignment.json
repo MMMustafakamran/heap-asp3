@@ -1,0 +1,1014 @@
+{
+ "framework": "Agent Spec",
+ "ui": "angular",
+ "repo": "heap-asp3",
+ "docBase": "https://docs.copilotkit.ai/angular/agent-spec/",
+ "versions": {
+  "@copilotkit/angular": "0.6.0",
+  "@copilotkit/runtime": "1.91.0",
+  "@copilotkit/core": "1.91.0",
+  "@copilotkit/voice": "1.91.0",
+  "@angular/core": "22.3.2",
+  "ag-ui-agent-spec": "0.2.0",
+  "pyagentspec": "26.3.1",
+  "langgraph": "1.2.25",
+  "wayflowcore": "26.1.2"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "report": {
+  "style": "status",
+  "h1": "Agent Spec",
+  "title": "Agent Spec (React Native) status",
+  "quickstartHeading": "Quickstart",
+  "quickstartHeader": [
+   "Frontend",
+   "Quickstart"
+  ],
+  "clipsToUpload": true,
+  "columns": [
+   "Page/Section",
+   "Results"
+  ],
+  "resultColumn": 1,
+  "guidesHeading": "Guides (Angular)"
+ },
+ "sections": [
+  {
+   "label": "Basics",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Chat",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Custom Look and Feel",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Threads",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Generative UI",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Controlled",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Declarative",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Open-ended",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Interactivity",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Shared state",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Human-in-the-loop",
+   "cells": [
+    "Sub section"
+   ]
+  },
+  {
+   "label": "Agent capabilities",
+   "cells": [
+    "Section"
+   ]
+  },
+  {
+   "label": "Agent Spec",
+   "cells": [
+    "Sub section"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Angular",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    1
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: the backend step is a callout only; the runtime server and the Agent Spec agent come from other pages (harness: Node runtime + the LangGraph page's agent)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-01-Quickstart",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    17
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: popup and sidebar are mounted together; mount one at a time. `agentId=\"support\"` must be registered in the runtime."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-02-PrebuiltComponents",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-03-ClfCss",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-04-ClfSlots",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    10
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: with today's packages `ng serve` fails on the page's `runAgent({ agent })` line (TS2739, two `@ag-ui/client` copies)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-05-ClfHeadlessUi",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-05-ClfHeadlessUi.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "await this.copilotKit.core.runAgent({ agent });",
+      "caption": "ng serve fails TS2739 on this line: @copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, core 1.91.0 uses 1.0.5 (FINDINGS.md #10)"
+     }
+    ],
+    "note": [
+     "page says call copilotKit.core.runAgent with the agent and the headless chat sends ur message",
+     "with todays install ng serve wont even compile,ts2739 type abstractagent is missing _threadId maxEnforcedEntries",
+     "angular 0.6.0 pins ag-ui client 1.0.2 exact but core 1.91 uses 1.0.5,so u get two copies of abstractagent",
+     "the runAgent line straight from the page is what breaks,i had to cast it to get the rest of the app building"
+    ]
+   }
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    12
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: the page has no Agent Spec note; the adapter passes only text parts to the model, so the agent may not see the image."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    14
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: the backend setup link leads to the React voice page; transcriptionService moves to the Angular runtime as is."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-07-Voice",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    16
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: needs CopilotKit Intelligence (threads license)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-08-ThreadsDrawer",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    15
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-09-HeadlessThreads",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    11
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined. The page gives no Agent Spec `ClientTool` for the tool."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-10-FrontendTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "generative-ui",
+   "label": "Overview",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": false,
+   "docPath": "generative-ui",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: overview page, no code to run."
+   ],
+   "links": []
+  },
+  {
+   "id": "gen-ui-tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    11
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: no imports and no host component; the page gives no Agent Spec `ClientTool` for `show_incident`."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "gen-ui-tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    11
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: the handler fetches `/api/weather`, a placeholder the page doesn't provide; no Agent Spec `ClientTool` for `getWeather`."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "Declarative",
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    9
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: no backend configuration for Agent Spec; the A2UI surface never renders (`productCatalog` is also never defined)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-14-A2ui",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-14-A2ui.json"
+    }
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning.",
+      "caption": "No Agent Spec backend for A2UI (FINDINGS.md #9)"
+     }
+    ],
+    "note": [
+     "page says the agent renders ui from your catalog",
+     "asked for a flight card, only a text reply",
+     "no backend config for agent spec on the page and productcatalog never defined"
+    ]
+   }
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: the MCP app never renders; the MCP tools the runtime adds never reach the Agent Spec agent, and the page names no MCP server."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-15-McpApps",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-15-McpApps.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
+      "caption": "Agent Spec drops the run's tools (FINDINGS.md #3)"
+     }
+    ],
+    "note": [
+     "page says mcp tool requests go thru the selected ag-ui agent and the app shows in chat",
+     "asked for an mcp app, agent just answers in text, no app shows",
+     "the agent spec adapter only passes the messages to the agent, the tools the runtime adds for the mcp server never get there",
+     "page also never says which mcp server to use, i had to add one in the runtime"
+    ]
+   }
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Open-ended",
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: no sandboxed UI ever renders; the runtime's `openGenerativeUI` flag is never shown and the Agent Spec agent never gets the UI tool."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-16-OpenGenerativeUi.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer.",
+      "caption": "Only the frontend half is shown (FINDINGS.md #4)"
+     }
+    ],
+    "note": [
+     "page says the agent streams sandboxed html into the chat",
+     "asked for three filter buttons, no sandbox iframe shows, only text",
+     "page only shows the frontend config, the runtime openGenerativeUI option is never shown",
+     "and the agent spec adapter drops the tools so the agent cant call the ui tool anyway"
+    ]
+   }
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    5
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: the agent never sees the state written with `agent.setState`; it can't answer the priority."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-17-SharedState",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-17-SharedState.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Click Mark high priority, then ask the agent for the current priority. It answers \"high\".",
+      "caption": "Agent Spec never gets the state (FINDINGS.md #5)"
+     }
+    ],
+    "note": [
+     "page says click mark high priority then the agent answers high",
+     "panel shows priority high but the agent doesnt know it",
+     "agent spec adapter only sends the messages to the agent, the state is dropped",
+     "page has no agent spec side for shared state at all"
+    ]
+   }
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: the `connectAgentContext` values never reach the Agent Spec agent; it doesn't know the user."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-18-AgentReadonly",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-18-AgentReadonly.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Use connectAgentContext for values such as the signed-in user's name, selected record, timezone, or current screen.",
+      "caption": "Context never reaches Agent Spec (FINDINGS.md #6)"
+     }
+    ],
+    "note": [
+     "page says the agent reads the users name timezone and selected record from the context",
+     "asked for my name and timezone, agent doesnt know them",
+     "the agent spec adapter drops the run context, only messages get to the agent",
+     "page gives nothing for agent spec here"
+    ]
+   }
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: the approval card never appears; `requestApproval` never reaches the Agent Spec agent and the page gives no Agent Spec `ClientTool`."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-19-HitlOverview",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-19-HitlOverview.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "There is no handler. CopilotKit supplies one that waits for respond, returns the decision to the agent, and continues the run.",
+      "caption": "No Agent Spec ClientTool for requestApproval (FINDINGS.md #2)"
+     }
+    ],
+    "note": [
+     "page says the approval card shows in chat and approve continues the run",
+     "asked it to delete the staging db, no card, agent just replies in text",
+     "tools registered in the browser never reach the agent spec agent, adapter only passes messages",
+     "for agent spec the tool has to be a clienttool in the agent config and this page never shows one"
+    ]
+   }
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    7
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: no Agent Spec backend that pauses is shown; the interrupt panel never appears."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-20-UseInterrupt",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-20-UseInterrupt.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "When the backend agent pauses for input, injectInterrupt gives you a typed controller for the pending decision.",
+      "caption": "No Agent Spec backend that pauses (FINDINGS.md #7)"
+     }
+    ],
+    "note": [
+     "page says when the backend agent pauses the panel shows the decision",
+     "asked it to ship the release, no panel, just a text reply",
+     "page never shows an agent spec agent that pauses",
+     "agent spec agents dont emit interrupts at all so injectinterrupt never fires"
+    ]
+   }
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    8
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Issue: no Agent Spec interrupt backend is shown; Approve / Reject never appear."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-angular-21-HeadlessInterrupts.json"
+    }
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+      "caption": "No Agent Spec interrupt backend (FINDINGS.md #8)"
+     }
+    ],
+    "note": [
+     "page says the agent store holds the pending decision when the backend emits an interrupt",
+     "asked to ship the ticket, approve and reject never show",
+     "no agent spec backend that emits an interrupt on the page and ticketing agent isnt registered anywhere",
+     "agent spec has no interrupts so nothing to resolve"
+    ]
+   }
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    18
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: `searchOrders` is never defined (TS2304)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-22-WebMcp",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "langgraph",
+   "label": "Agent Spec LangGraph Integration with AG-UI",
+   "kind": "guide",
+   "group": "Agent Spec",
+   "child": true,
+   "docPath": "langgraph",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    13
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: `agent.json` is never given; the UI step is the Next.js starter (`pnpm dev`, port 3000)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-23-AgentSpecLangGraph",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "wayflow",
+   "label": "Agent Spec WayFlow Integration with AG-UI",
+   "kind": "guide",
+   "group": "Agent Spec",
+   "child": true,
+   "docPath": "wayflow",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    13
+   ],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: `agent.json` is never given; the UI step is the Next.js starter (`pnpm dev`, port 3000)."
+   ],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-angular-24-AgentSpecWayFlow",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multi-agent-subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "block": null,
+   "review": {
+    "verdict": null,
+    "approvedAt": null,
+    "by": null
+   },
+   "added": "2026-12-02",
+   "probed": false,
+   "notes": [
+    "Note: page says \"Not available for agent-spec yet\"."
+   ],
+   "links": []
+  }
+ ]
+}

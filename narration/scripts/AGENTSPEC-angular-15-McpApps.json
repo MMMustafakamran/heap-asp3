@@ -1,0 +1,34 @@
+{
+ "clip": "AGENTSPEC-angular-15-McpApps",
+ "page": "mcp-apps",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the MCP Apps page for Agent Spec with Angular, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "So this is the problem, the page says MCP tool requests go through the selected agent, but uh, for Agent Spec they never get there."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked for an app from the MCP server, it should show the app in the chat, but the agent just answers in text."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says the MCP app shows in the chat. Instead the agent only replies in text. The Agent Spec adapter only passes the messages, so the MCP tools never reach the agent, and the page doesn't even name an MCP server."
+  },
+  {
+   "at": "+",
+   "text": "That's the problem here, please have a look."
+  }
+ ]
+}

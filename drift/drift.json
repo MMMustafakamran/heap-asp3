@@ -1,0 +1,197 @@
+{
+  "checkedAt": "2026-12-02T11:06:20.992Z",
+  "root": "angular/agent-spec",
+  "state": "clean",
+  "unknown": [],
+  "pages": [
+    {
+      "docPath": "",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "custom-look-and-feel/css",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/css",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "custom-look-and-feel/headless-ui",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/headless-ui",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "custom-look-and-feel/slots",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/slots",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "frontend-tools",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/frontend-tools",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "generative-ui",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/generative-ui",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "generative-ui/a2ui",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/generative-ui/a2ui",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "generative-ui/mcp-apps",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/generative-ui/mcp-apps",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "generative-ui/open-generative-ui",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/generative-ui/open-generative-ui",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "generative-ui/tool-based",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/generative-ui/tool-based",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "generative-ui/tool-rendering",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/generative-ui/tool-rendering",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "headless-threads",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/headless-threads",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "human-in-the-loop",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "human-in-the-loop/headless",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop/headless",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "human-in-the-loop/useInterrupt",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop/useInterrupt",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "langgraph",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/langgraph",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "multi-agent/subagents",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/multi-agent/subagents",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "multimodal-attachments",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/multimodal-attachments",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "prebuilt-components",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/prebuilt-components",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "prebuilt-components/copilot-threads-drawer",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/prebuilt-components/copilot-threads-drawer",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "shared-state",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/shared-state",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "shared-state/agent-readonly",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/shared-state/agent-readonly",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "voice",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/voice",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "wayflow",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/wayflow",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    },
+    {
+      "docPath": "webmcp",
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/webmcp",
+      "tracked": true,
+      "active": true,
+      "state": "same"
+    }
+  ],
+  "sidebar": {
+    "added": [],
+    "removed": [],
+    "renamed": []
+  },
+  "reach": [],
+  "newPages": [],
+  "deadLinks": [
+    {
+      "url": "https://docs.copilotkit.ai/angular/agent-spec/shared-state/streaming",
+      "how": "linked from /angular/agent-spec/multi-agent/subagents"
+    }
+  ],
+  "held": []
+}

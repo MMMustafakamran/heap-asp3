@@ -1,0 +1,9 @@
+{
+ "text": "So this is the problem, the page needs a backend that sends an interrupt, and uh, none is given for Agent Spec.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.87,
+ "file": "5db6d043d0a06c228aa063df0ba01b0e.mp3",
+ "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+ "at": "evidence"
+}

@@ -1,0 +1,30 @@
+{
+ "clip": "AGENTSPEC-angular-17-SharedState",
+ "page": "shared-state",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Shared State page for Agent Spec with Angular, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "So this is the problem, the page says after clicking mark high priority, the agent answers high."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. After clicking mark high priority, the panel shows high, but the agent doesn't know the priority at all."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says the agent reads the state the app writes. It doesn't. The Agent Spec adapter only sends the messages, the state is dropped, and the page has nothing for Agent Spec here."
+  },
+  {
+   "at": "+",
+   "text": "That's it for this one, kindly look into this issue."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+URL: https://docs.copilotkit.ai/angular/agent-spec
+FINAL: https://docs.copilotkit.ai/angular/agent-spec
+
+Angular
+
+Connect an Angular app to Copilot Runtime with CopilotKit.
+
+Copy Markdown
+Open
+
+This guide takes an Angular app to a working chat UI backed by Copilot Runtime. When you select an agent backend in the sidebar, the backend step below changes with it. Without a selection, the guide uses CopilotKit's BuiltInAgent.
+
+The runtime runs on your server, keeps model credentials out of the browser, and exposes the default agent that CopilotChat uses automatically.
+
+Take your Angular copilot from local to production
+Add threads, inspection, and cloud-hosted or self-hosted CopilotKit Intelligence without changing the Angular frontend APIs in this guide.
+Get CopilotKit Intelligence free
+Start with your coding agent
+Copy Anchor Link
+
+Use this prompt to connect your Angular app to Copilot Runtime with the selected agent backend, then verify a working conversation. You can also follow the manual steps below.
+
+Copy prompt
+View prompt
+
+Open your coding agent in your project's folder, or in an empty folder for a new app.
+
+Prerequisites
+An OpenAI API key (or another model provider supported by Model Selection)
+Angular 22
+Node.js 22
+Getting started
+Create your Angular app
+
+If you don't have one already, pin the CLI to the supported major:
+
+Copy Text
+npx @angular/cli@22 new my-copilot-app
+cd my-copilot-app
+Install CopilotKit
+
+@copilotkit/angular gives you Angular components, directives, and services for CopilotKit. It supports zoneless applications. Install it with @angular/cdk, and install @copilotkit/runtime for your local Copilot Runtime server:
+
+npm
+pnpm
+yarn
+npm install @copilotkit/angular @angular/cdk @copilotkit/runtime
+npm install -D tsx typescript @types/node
+Match @angular/cdk to your Angular version
+Connect the selected agent backend
+Expose the selected backend through Copilot Runtime
+Import the styles
+
+Add the package stylesheet to your global styles. It's self-contained, so the chat renders without any other CSS.
+
+src/styles.css
+@import "@copilotkit/angular/styles.css";
+Connect to Copilot Runtime
+
+Point provideCopilotKit at the runtime endpoint. The chat uses the agent that your runtime registers as default.
+
+src/app/app.config.ts
+import { ApplicationConfig } from "@angular/core";
+import { provideCopilotKit } from "@copilotkit/angular";
+export const appConfig: ApplicationConfig = {
+  providers: [
+    provideCopilotKit({
+      runtimeUrl: "http://localhost:8200/api/copilotkit",
+    }),
+  ],
+};
+Add the chat UI
+
+Import the CopilotChat component into your root component and drop it into the template.
+
+src/app/app.ts
+import { Component } from "@angular/core";
+import { CopilotChat } from "@copilotkit/angular";
+@Component({
+  selector: "app-root",
+  imports: [CopilotChat],
+  template: `
+    <div style="height: 100vh">
+      <copilot-chat />
+    </div>
+  `,
+})
+export class App {}
+Run the backend, runtime, and Angular app
+
+Start the selected agent backend and Copilot Runtime with the commands from its runtime guide. Confirm http://localhost:8200/api/copilotkit/info reports the default agent, then start Angular:
+
+npm start
+
+Open the Angular CLI URL (usually http://localhost:4200) and send a message. The request now follows the selected path end to end: Angular → Copilot Runtime → your selected agent backend.
+
+Open Inspector and confirm setup
+
+On localhost, click the Inspector button in the corner of the app.
+
+Open Inspect, then Agent. Your agent is listed.
+Send a chat message. Open Inspect, then AG-UI Events. Events are moving.
+Open Rich Threads. The list is unlocked (Intelligence is on), or locked with Copy setup prompt (Intelligence is off).
+
+More detail: Inspector.
+
+Next steps
+Prebuilt Components: choose a chat surface, then follow the sidebar to frontend tools, generative UI, human-in-the-loop, shared state, threads, attachments, and headless UI.
+Runtime and backend docs: configure the server, secure requests, and deploy without leaving the selected Angular surface.
+
+Later:
+
+CopilotKit Intelligence: add threads, inspection, and cloud-hosted or self-hosted operations.
+Angular API reference: use components, signals, tools, context, and runtime services.
+Production and lifecycle: handle cleanup, errors, server rendering, hydration, zoneless Angular, and browser-only features.
+
+How is this guide?
+
+Good
+Bad
+Next Page
+Build with agents
+
+=== TAB: yarn ===
+
+yarn add @copilotkit/angular @angular/cdk @copilotkit/runtime
+yarn add -D tsx typescript @types/node
+

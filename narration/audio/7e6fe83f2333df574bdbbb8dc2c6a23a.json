@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the page says the agent reads the state the app writes. It doesn't. The Agent Spec adapter only sends the messages, the state is dropped, and the page has nothing for Agent Spec here.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.282,
+ "file": "7e6fe83f2333df574bdbbb8dc2c6a23a.mp3",
+ "clip": "AGENTSPEC-angular-17-SharedState",
+ "at": "notepad"
+}

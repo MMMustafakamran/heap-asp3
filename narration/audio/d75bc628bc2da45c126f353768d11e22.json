@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the page says the context goes to the agent on every run. With Agent Spec the adapter drops the context, so the agent never sees it, and the page gives no Agent Spec setup.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.421,
+ "file": "d75bc628bc2da45c126f353768d11e22.mp3",
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "at": "notepad"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "Moving on to the demo. I asked it to ship the ticket, approve and reject should show up, but they never do.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.245,
+ "file": "15b3d36ce1f9910d92a34d2661131749.mp3",
+ "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+ "at": "demo"
+}

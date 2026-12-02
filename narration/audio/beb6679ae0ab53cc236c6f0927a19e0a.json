@@ -1,0 +1,9 @@
+{
+ "text": "So this is the problem, the page says the agent gets values like the user's name and timezone, but uh, Agent Spec never receives them.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.82,
+ "file": "beb6679ae0ab53cc236c6f0927a19e0a.mp3",
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "at": "evidence"
+}

@@ -1,0 +1,34 @@
+{
+ "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+ "page": "headless-interrupts",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Headless Interrupts page for Agent Spec with Angular, and I'm reporting a problem on this page."
+  },
+  {
+   "at": "evidence",
+   "text": "So this is the problem, the page needs a backend that sends an interrupt, and uh, none is given for Agent Spec."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, I've implemented the exact code from the doc."
+  },
+  {
+   "at": "added",
+   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+  },
+  {
+   "at": "demo",
+   "text": "Moving on to the demo. I asked it to ship the ticket, approve and reject should show up, but they never do."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says the agent store holds the pending decision. Nothing ever shows. There's no Agent Spec interrupt backend, and the ticketing agent isn't registered anywhere."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, kindly check this and fix it."
+  }
+ ]
+}

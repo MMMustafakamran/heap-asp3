@@ -1,0 +1,9 @@
+{
+ "text": "Moving on to the demo. I asked for three filter buttons, it should render a sandboxed UI in the chat, but umm, nothing renders, just text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.938,
+ "file": "4b458648c0a9e503b046032f9325fdc0.mp3",
+ "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+ "at": "demo"
+}

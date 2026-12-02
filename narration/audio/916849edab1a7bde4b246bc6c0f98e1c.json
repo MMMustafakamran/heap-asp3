@@ -1,0 +1,9 @@
+{
+ "text": "Moving on to the demo. I asked for my name and timezone, it should know them from the context, but the agent says it doesn't know.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.709,
+ "file": "916849edab1a7bde4b246bc6c0f98e1c.mp3",
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "at": "demo"
+}

@@ -1,0 +1,39 @@
+URL: https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/css
+FINAL: https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/css
+
+CSS Customization
+
+Restyle the prebuilt Angular chat with scoped CSS on its stable classes.
+
+Copy Markdown
+Open
+
+Restyle the prebuilt chat from Prebuilt Components with plain CSS. Import the package stylesheet first, as shown in Add an inline chat.
+
+Scope CSS changes
+Copy Anchor Link
+
+The package stylesheet exposes stable chat classes. Put a scope class on your feature host so the change stays local.
+
+src/styles.css
+Copy Text
+.support-chat .copilotKitUserMessage {
+  color: white;
+  background: #2563eb;
+  border-radius: 0.75rem;
+}
+.support-chat .copilotKitAssistantMessage {
+  padding: 0.75rem;
+  color: #172554;
+  background: #eff6ff;
+Next steps
+Slots: replace a part of the chat with your own component.
+
+How is this guide?
+
+Good
+Bad
+Previous Page
+Prebuilt Components
+Next Page
+Slots (Subcomponents)

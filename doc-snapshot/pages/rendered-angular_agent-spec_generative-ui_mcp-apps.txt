@@ -1,0 +1,38 @@
+URL: https://docs.copilotkit.ai/angular/agent-spec/generative-ui/mcp-apps
+FINAL: https://docs.copilotkit.ai/angular/agent-spec/generative-ui/mcp-apps
+
+MCP Apps
+
+Render the interactive app resources an MCP server returns in Angular chat.
+
+Copy Markdown
+Open
+
+Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource.
+
+src/app/app.config.ts
+Copy Text
+import { ApplicationConfig } from "@angular/core";
+import { provideCopilotKit } from "@copilotkit/angular";
+import { provideMCPApps } from "@copilotkit/angular/mcp-apps";
+export const appConfig: ApplicationConfig = {
+  providers: [
+    provideCopilotKit({ runtimeUrl: "/api/copilotkit" }),
+    provideMCPApps(),
+  ],
+};
+
+MCP resource and tool requests travel through the selected AG-UI agent. The browser provider does not take a server URL.
+
+Next steps
+Copy Anchor Link
+Other generative UI paths
+
+How is this guide?
+
+Good
+Bad
+Previous Page
+A2UI
+Next Page
+Open Generative UI
