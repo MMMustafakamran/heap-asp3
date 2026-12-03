@@ -52,6 +52,7 @@ Finding clip shape, ~7-9 lines (level 1; level 2 in VOICE §5a):
 | `action` (`action#2` on React Native) | what I'm asking the agent |
 | `sent` or `waiting` | one short, natural reaction while it works ("hm, it's thinking", "taking a sec"). Never a stock narrator line such as "ok, it's going, let's watch the progress" (rule 2) |
 | `result` | what's wrong, as seen on screen, in general terms (rule 4) |
+| `covers` (shared clip only, AUTORECORDER §2a) | the other pages have the same problem and why ("and it's the same on surfaces, catalogs and the rest, they all build on this"). Before the recorder has the `covers` mark, this goes as a `result +` line |
 | `notepad` | recap (full clips only, rule 5) |
 | `+` | polite close, last line of the clip (rule 6) |
 

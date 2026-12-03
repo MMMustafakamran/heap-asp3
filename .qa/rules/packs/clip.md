@@ -48,8 +48,16 @@ CI enforces it: `tools/evidence_check.mjs` (plan job) holds a page whose `FINDIN
 - **React Native emulator exception:** on the Android emulator the chat prompt is **pasted in one go** (one adb `input text`, via `pastePrompt()` in `actions/android.actions.ts`), no typing effect. `ANDROID_TYPE=human` switches to per-character `typeHuman` pacing. Applies to every `*/react-native` repo.
 - Call `openNotepad` / `typeInNotepad` / `closeNotepad` from the page's action, not from `core/`.
 
+## AUTORECORDER §2a. One clip for several pages with the same error
+When **3 or more** pages fail with the **exact same error** (owner, 2026-12-03; e.g. Components and surfaces and its sub-pages: Surfaces, Catalogs, State and actions, Standard catalog, Theming, Transports, Markdown mode, Adopt from A2UI), make **one** clip instead of one per page.
+- **Exact same** means the same finding (`#N`), the same cause and the same visible result. A page with its own different error, an extra defect or code that fails differently gets its own clip.
+- **Where:** film the full finding clip (AUTORECORDER §2, or the level-2 short clip) on the page the others build on, usually the parent. Show its own code and demo as normal.
+- **Then cover the others:** back on the docs, point at each covered page in the sidebar: hover it, or open it briefly to show it uses the same base. The voice says that these pages fail the same way and why (they build on the same component, runtime or agent). The covered pages are not demoed one by one.
+- **Records:** the clip lives on the representative page's `links[]`. Each covered page keeps its own row and status. Its `links[]` points at the same clip id, and its `finding.covers` names the representative page. One Loom upload serves them all.
+- **Recorder support is still to build:** a `coverPages` list in the page config, plus a sidebar step with its own `covers` mark. Until it lands, record the representative page normally. The covered pages link its clip, and the voice says on `result +` that the listed pages fail the same way.
+
 ## AUTORECORDER §3. Working clips (✅ pages)
-- **Every clip, ✅ and ❌/⚠️, shows `VERSIONS.md`:** the core appends it as the last IDE tab (scrolled ~3 s, never selected, no mark, never spoken) unless the page lists it already; missing locally → skipped with a log line.
+- **Every clip, ✅ and ❌/⚠️, shows `VERSIONS.md`:** the core appends it as the last IDE tab (scrolled ~3 s, never selected) unless the page lists it already; missing locally → skipped with a log line. No mark unless the script has a `versions` line (VOICE §4): then it gets a `versions` mark and holds until the line ends.
 
 - No Notepad segment, no doc-evidence step.
 - Exception: temperature-only pages get the temperature line highlighted and a short "temp issue" note (QA-RULES §7).

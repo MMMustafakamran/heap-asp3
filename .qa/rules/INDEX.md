@@ -22,6 +22,7 @@ Section IDs (`QA-RULES §8a`, `VOICE §5`, `Flow A`) are stable names used in ru
 | AUTORECORDER | AUTORECORDER §0. Probe first, film last | [packs/build.md](packs/build.md) |
 | AUTORECORDER | AUTORECORDER §1. Clips must look hand-recorded | [packs/clip.md](packs/clip.md) |
 | AUTORECORDER | AUTORECORDER §2. Finding clips (❌ / ⚠️ pages) | [packs/clip.md](packs/clip.md) |
+| AUTORECORDER | AUTORECORDER §2a. One clip for several pages with the same error | [packs/clip.md](packs/clip.md) |
 | AUTORECORDER | AUTORECORDER §3. Working clips (✅ pages) | [packs/clip.md](packs/clip.md) |
 | AUTORECORDER | AUTORECORDER §4. Timeline marks | [packs/clip.md](packs/clip.md) |
 | AUTORECORDER | AUTORECORDER §5. Reference implementation (copy when porting) | [packs/clip.md](packs/clip.md) |
