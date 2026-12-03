@@ -1,0 +1,9 @@
+{
+ "text": "And, uh, the background stays the same, the tool never runs, it just answers in text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.409,
+ "file": "5bb4720b7cb570caaf04aecb5edbd1f0.mp3",
+ "clip": "AGENTSPEC-angular-10-FrontendTools",
+ "at": "result"
+}

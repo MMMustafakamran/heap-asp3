@@ -1,0 +1,9 @@
+{
+ "text": "The page says ask for the weather in Paris, and a weather card shows up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.341,
+ "file": "6a6679c2d39a09e7a5cf9bc7e61f1582.mp3",
+ "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+ "at": "evidence"
+}

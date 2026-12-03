@@ -1,0 +1,9 @@
+{
+ "text": "And it relies on AG-UI interrupts, which Agent Spec agents don't send at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.78,
+ "file": "6741b7fdab1ba46b590ffdc04e7a3954.mp3",
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "at": "evidence#2"
+}

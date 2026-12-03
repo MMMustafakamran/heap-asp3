@@ -1,0 +1,9 @@
+{
+ "text": "So, the page says the store holds the pending decision. But there's no Agent Spec backend that sends an interrupt, the ticketing agent is missing, and Agent Spec has no interrupts anyway.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.56,
+ "file": "6adef0f0d7372cab3c335877dbff1d47.mp3",
+ "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+ "at": "notepad"
+}

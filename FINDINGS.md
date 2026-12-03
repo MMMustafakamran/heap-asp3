@@ -58,6 +58,30 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 - **Doc:** "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision." and `injectAgentStore("ticketing")`.
 - **Result (expected):** no pending decision ever appears; Approve / Reject never show. Harness: `ticketing` mapped to the LangGraph page's agent (`CHANGED:` in `frontend/server.ts`).
 
+### [Frontend Tools](https://docs.copilotkit.ai/angular/agent-spec/frontend-tools)
+
+**#11 The frontend tool never reaches the Agent Spec agent, and no Agent Spec `ClientTool` is given.**
+- **Doc:** "Frontend tools let an agent call code inside the user's browser." and `registerFrontendTool(createBackgroundTool(background))`.
+- **Result:** asked for a sunset gradient background, `change_background` never runs and the background stays the same; the agent answers in text (it asks for an image to edit). The tool travels in the run's `tools`, which the adapter drops; the page never shows the `ClientTool` an Agent Spec agent needs. Team had ✅; confirmed by CI 2026-12-02.
+
+### [Components as Tools](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/tool-based)
+
+**#19 `show_incident` never reaches the Agent Spec agent, though the page says the agent needs no change.**
+- **Doc:** "There is no handler, and nothing changes in your agent. The tool is declared by the frontend and forwarded over AG-UI, so this works the same behind a Python agent as a TypeScript one."
+- **Result:** asked for incident INC-4711, no incident card renders; the agent answers in text. The adapter drops the run's `tools`, so an Agent Spec agent does need a change (a `ClientTool`), which the page denies. Team had ✅; confirmed by CI 2026-12-02.
+
+### [Tool Call Rendering](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/tool-rendering)
+
+**#20 `getWeather` never reaches the Agent Spec agent, so the weather card never shows.**
+- **Doc:** "Ask the agent for the weather in Paris. The weather card shows "Loading weather for Paris", then the city and the tool result."
+- **Result:** asked for the weather in Paris, no weather card (not even the loading state); the agent answers in text. The tool is registered in the browser only and the adapter drops the run's `tools`; no Agent Spec `ClientTool` is shown. Team had ✅; confirmed by CI 2026-12-02.
+
+### [WebMCP](https://docs.copilotkit.ai/angular/agent-spec/webmcp)
+
+**#21 The CopilotKit agent never calls `searchOrders`.**
+- **Doc:** "CopilotKit can publish an existing frontend tool to document.modelContext. The same handler then works for your CopilotKit agent and for WebMCP-aware browser agents."
+- **Result:** asked the CopilotKit agent for shipped orders, `searchOrders` is never called; the agent says it can't access the order history. The adapter drops the run's `tools`. The browser-agent path (`document.modelContext`) is not available in the CI browser and is not judged here. Team had ✅; confirmed by CI 2026-12-02.
+
 ### [A2UI](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/a2ui)
 
 **#9 No backend configuration for Agent Spec (already reported by the team).**
@@ -67,7 +91,6 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 ## Minor notes
 
 - #1 Quickstart: the "Connect the selected agent backend" step is a callout only; the linked Copilot Runtime guide shows a Next.js route and sends Express / Node users back to the quickstart. No Node runtime server and no Agent Spec agent on the page (harness: `frontend/server.ts`, `ADDED:`, with an `HttpAgent` to the LangGraph page's `backend/app.py`). `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
-- #11 Frontend Tools, Components as Tools, Tool Call Rendering (team ✅) and WebMCP: the tools are registered in the browser only and no page gives the Agent Spec `ClientTool` the agent needs; Components as Tools even says "nothing changes in your agent". The adapter drops the run's `tools` (reproduced at the agent endpoint, see above), so the agent answers in text instead of calling the tool. Kept ✅ on the team's result (WebMCP: its main path, a browser agent calling the handler, bypasses the agent); to be confirmed by CI.
 - #12 Multimodal Attachments: no Agent Spec note; `content_to_text` drops image / file parts ("Skipping non-text … content part"), so the agent answers without seeing the attachment. Kept ✅ on the team's result; to be confirmed by CI.
 - #13 Agent Spec LangGraph / WayFlow: `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`); the UI step is the Next.js starter (`pnpm dev`, `http://localhost:3000`) on an Angular page.
 - #14 Voice: the backend setup link leads to the React voice page; `transcriptionService` moves to the Angular runtime as is.

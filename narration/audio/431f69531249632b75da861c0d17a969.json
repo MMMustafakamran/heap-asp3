@@ -1,0 +1,9 @@
+{
+ "text": "Yeah, no incident card at all, it just replies with plain text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.669,
+ "file": "431f69531249632b75da861c0d17a969.mp3",
+ "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+ "at": "result"
+}

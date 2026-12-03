@@ -420,7 +420,7 @@
    "child": false,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     11
    ],
@@ -433,16 +433,32 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined. The page gives no Agent Spec `ClientTool` for the tool."
+    "Issue: change_background never runs; the Agent Spec adapter drops the app's tools, no ClientTool shown."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-angular-10-FrontendTools",
      "loom": "https://www.loom.com/share/c202a9b31321487c9b8cb465e62b19d7",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-03",
+     "narration": "narration/scripts/AGENTSPEC-angular-10-FrontendTools.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Frontend tools let an agent call code inside the user's browser.",
+      "caption": "Agent Spec never gets the frontend tool (FINDINGS.md #11)"
+     }
+    ],
+    "note": [
+     "page says the agent can call change_background in the browser and the background changes",
+     "asked for a sunset gradient, background never changed, agent just answered in text",
+     "agent spec adapter only sends the messages to the agent, the tools the app registers are dropped",
+     "page gives no agent spec clienttool for change_background either"
+    ]
+   }
   },
   {
    "id": "generative-ui",
@@ -475,9 +491,9 @@
    "child": true,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
-    11
+    19
    ],
    "block": null,
    "review": {
@@ -488,16 +504,32 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: no imports and no host component; the page gives no Agent Spec `ClientTool` for `show_incident`."
+    "Issue: no incident card; the Agent Spec adapter drops show_incident, though the page says nothing changes in your agent."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-angular-12-GenUiToolBased",
      "loom": "https://www.loom.com/share/1c1cd2e5e38c4d40aef2ab12ce53b01b",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-03",
+     "narration": "narration/scripts/AGENTSPEC-angular-12-GenUiToolBased.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "There is no handler, and nothing changes in your agent.",
+      "caption": "Agent Spec never gets show_incident (FINDINGS.md #19)"
+     }
+    ],
+    "note": [
+     "page says registercomponent shows the card when the agent calls show_incident,nothing changes in ur agent",
+     "asked for incident inc-4711, no card, just a text reply",
+     "agent spec adapter drops the tools the app sends so the agent never sees show_incident",
+     "for agent spec u would need a clienttool in the agent config,page doesnt say that"
+    ]
+   }
   },
   {
    "id": "gen-ui-tool-rendering",
@@ -507,9 +539,9 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
-    11
+    20
    ],
    "block": null,
    "review": {
@@ -520,16 +552,32 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: the handler fetches `/api/weather`, a placeholder the page doesn't provide; no Agent Spec `ClientTool` for `getWeather`."
+    "Issue: no weather card; the Agent Spec adapter drops getWeather, no ClientTool shown."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
      "loom": "https://www.loom.com/share/bd1562a2b9c846db9cbdd92afacd76a6",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-03",
+     "narration": "narration/scripts/AGENTSPEC-angular-13-GenUiToolRendering.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Ask the agent for the weather in Paris. The weather card shows",
+      "caption": "Agent Spec never gets getWeather (FINDINGS.md #20)"
+     }
+    ],
+    "note": [
+     "page says ask for the weather in paris and the weather card shows",
+     "asked for paris weather, no card at all, agent answered in plain text",
+     "getweather is only registered in the browser and the agent spec adapter drops the run tools",
+     "no agent spec clienttool for it on the page"
+    ]
+   }
   },
   {
    "id": "a2ui",
@@ -839,7 +887,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: no Agent Spec backend that pauses is shown; the interrupt panel never appears."
+    "Issue: no Agent Spec agent that pauses is given, and Agent Spec sends no interrupts."
    ],
    "links": [
     {
@@ -856,13 +904,17 @@
      {
       "text": "When the backend agent pauses for input, injectInterrupt gives you a typed controller for the pending decision.",
       "caption": "No Agent Spec backend that pauses (FINDINGS.md #7)"
+     },
+     {
+      "text": "It supports standard AG-UI interrupts and the legacy on_interrupt custom event.",
+      "caption": "Agent Spec emits no interrupts (FINDINGS.md #7)"
      }
     ],
     "note": [
-     "page says when the backend agent pauses the panel shows the decision",
-     "asked it to ship the release, no panel, just a text reply",
-     "page never shows an agent spec agent that pauses",
-     "agent spec agents dont emit interrupts at all so injectinterrupt never fires"
+     "page says when the backend agent pauses injectinterrupt gives u the pending decision",
+     "but the page only has the frontend panel,no agent spec agent that pauses anywhere",
+     "agent spec agents dont send ag-ui interrupts at all so the panel can never show",
+     "u would have to write the whole pausing agent urself"
     ]
    }
   },
@@ -887,7 +939,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: no Agent Spec interrupt backend is shown; Approve / Reject never appear."
+    "Issue: no Agent Spec interrupt backend, and the ticketing agent is never defined."
    ],
    "links": [
     {
@@ -904,13 +956,17 @@
      {
       "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
       "caption": "No Agent Spec interrupt backend (FINDINGS.md #8)"
+     },
+     {
+      "text": "injectAgentStore(\"ticketing\")",
+      "caption": "The ticketing agent is defined nowhere (FINDINGS.md #8)"
      }
     ],
     "note": [
-     "page says the agent store holds the pending decision when the backend emits an interrupt",
-     "asked to ship the ticket, approve and reject never show",
-     "no agent spec backend that emits an interrupt on the page and ticketing agent isnt registered anywhere",
-     "agent spec has no interrupts so nothing to resolve"
+     "page says when the backend emits an ag-ui interrupt the store holds the pending decision",
+     "only the frontend component is given,no agent spec backend that emits an interrupt",
+     "and the ticketing agent it reads is never defined or registered anywhere",
+     "agent spec has no interrupts so approve and reject could never show"
     ]
    }
   },
@@ -922,9 +978,9 @@
    "child": false,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
-    11,
+    21,
     18
    ],
    "block": null,
@@ -936,16 +992,32 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: `searchOrders` is never defined (TS2304). The CopilotKit-agent path of the same handler doesn't reach Agent Spec (the run's tools are dropped)."
+    "Issue: the CopilotKit agent never calls searchOrders; the Agent Spec adapter drops the tool."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-angular-22-WebMcp",
      "loom": "https://www.loom.com/share/4748df12598342f2a660f571522fecac",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-03",
+     "narration": "narration/scripts/AGENTSPEC-angular-22-WebMcp.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "The same handler then works for your CopilotKit agent and for WebMCP-aware browser agents.",
+      "caption": "Agent Spec never gets searchOrders (FINDINGS.md #21)"
+     }
+    ],
+    "note": [
+     "page says the same searchorders handler works for ur copilotkit agent and for browser agents",
+     "asked the copilotkit agent for shipped orders, it never called searchorders,said it cant see my orders",
+     "agent spec adapter drops the tools the app registers so the agent never gets it",
+     "also searchorders itself is never defined on the page"
+    ]
+   }
   },
   {
    "id": "langgraph",

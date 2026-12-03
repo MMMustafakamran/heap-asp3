@@ -1,0 +1,42 @@
+{
+ "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+ "page": "gen-ui-tool-rendering",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "So this one's the Tool Call Rendering page, Agent Spec on Angular, and it's not working right."
+  },
+  {
+   "at": "evidence",
+   "text": "The page says ask for the weather in Paris, and a weather card shows up."
+  },
+  {
+   "at": "ide",
+   "text": "So here's my project, the weather card and the tool are from the page."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for the weather in Paris."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, let's give it a moment."
+  },
+  {
+   "at": "result",
+   "text": "And, umm, there's no weather card, not even the loading one, just a text answer."
+  },
+  {
+   "at": "notepad",
+   "text": "So the page promises a weather card, and none shows. The weather tool is only registered in the browser, and the Agent Spec adapter drops it, uh, with no client tool on the page either."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, worth a look when you get a chance."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "text": "So the page says the agent calls the tool and the background changes. It doesn't. The Agent Spec adapter drops the tools the app registers, and the page never shows the Agent Spec client tool you'd need.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.211,
+ "file": "facc3c9709a504cc05670671f72a0381.mp3",
+ "clip": "AGENTSPEC-angular-10-FrontendTools",
+ "at": "notepad"
+}

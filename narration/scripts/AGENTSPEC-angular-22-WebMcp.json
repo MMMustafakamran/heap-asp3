@@ -1,0 +1,42 @@
+{
+ "clip": "AGENTSPEC-angular-22-WebMcp",
+ "page": "webmcp",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok, this is the WebMCP page for Agent Spec on Angular, and I've got a problem to show on it."
+  },
+  {
+   "at": "evidence",
+   "text": "Right here it says the same handler works for your CopilotKit agent too."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, the order search component is from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Alright, let's try it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking the agent to search my shipped orders."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "result",
+   "text": "So it says it can't access my orders, the search orders tool never gets called."
+  },
+  {
+   "at": "notepad",
+   "text": "So the page says the CopilotKit agent can use the same handler. It never calls it, because the Agent Spec adapter drops the app's tools. And, umm, search orders itself is never defined on the page."
+  },
+  {
+   "at": "+",
+   "text": "That's it for this page, it needs a fix."
+  }
+ ]
+}

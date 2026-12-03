@@ -294,6 +294,8 @@ export const PAGES = definePages([
     id: 'use-interrupt',
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
+    // AUTORECORDER §2b shape A: only a frontend panel; no Agent Spec agent that pauses is given (Agent Spec has no interrupts). Doc + evidence + Notepad, no IDE, no demo.
+    shape: 'doc',
     docPath: 'human-in-the-loop/useInterrupt',
     route: 'use-interrupt',
     ideFile: 'frontend/src/app/features/hitl/interrupt-panel.component.ts',
@@ -310,6 +312,8 @@ export const PAGES = definePages([
     id: 'headless-interrupts',
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
+    // AUTORECORDER §2b shape A: only a frontend store; no interrupt backend, the ticketing agent is defined nowhere. Doc + evidence + Notepad, no IDE, no demo.
+    shape: 'doc',
     docPath: 'human-in-the-loop/headless',
     route: 'headless-interrupts',
     ideFile: 'frontend/src/app/features/hitl/ticket-approval.component.ts',

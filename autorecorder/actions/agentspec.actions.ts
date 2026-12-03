@@ -16,6 +16,7 @@ import { type ActionContext, type PageActionHandler } from '../core/types';
 import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '../core/actions';
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
+import { voiceGate } from '../core/voice';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
@@ -23,6 +24,7 @@ import { humanizeNote } from '../core/overlays/note-style';
 import { attachImage } from './attach-image';
 import { glideClick, glideTo } from '../core/glide-click';
 import { waitStep } from '../core/ui-log';
+import { waitForUiOrRunEnd } from '../core/run-watch';
 
 // ---------------------------------------------------------------------------------------------
 // Findings shown in ❌/⚠️ clips: each page's `finding` record in assignment.json (core/findings.ts).
@@ -38,6 +40,7 @@ const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
 /** The Notepad note at the end of a ❌/⚠️ take, with its timeline marks. */
 async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
   if (!note) return;
+  await voiceGate('notepad'); // the result line ends before Notepad opens
   mark('notepad');
   await openNotepad(page, fileName);
   await typeInNotepad(page, humanizeNote(note), TYPING);
@@ -160,51 +163,53 @@ export const runHitlAction: PageActionHandler = async (page, config, _root, ctx)
 const lastReply = async (page: Page, scope?: string) =>
   ((await page.locator(scope ? scope + ' copilot-chat-assistant-message' : 'copilot-chat-assistant-message').last().innerText().catch(() => '')) || '').trim();
 
-/** Frontend Tools: change_background must change the gradient behind the chat. */
+/** Frontend Tools: change_background must change the gradient behind the chat (FINDINGS.md #11). */
 export const runFrontendToolsAction: PageActionHandler = async (page, config, _root, ctx) => {
   const host = page.locator('[data-testid="background-host"]').first();
   const before = await host.evaluate((el) => (el as HTMLElement).style.background).catch(() => '');
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
-  const changed = await page
+  const changedP = page
     .waitForFunction(
       (prev) => (document.querySelector('[data-testid="background-host"]') as HTMLElement | null)?.style.background !== prev,
       before,
       { timeout: 90000 },
     )
-    .then(() => true)
-    .catch(() => false);
+    .then(() => true as const);
+  const changed = !!(await waitForUiOrRunEnd(page, changedP, { timeoutMs: 90000 })).ui;
   await settle(page, msgCount, ctx);
-  if (!changed) ctx.fail('change_background never ran: the background did not change.');
+  await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+  await finish(page, config, ctx, changed ? undefined : 'change_background never ran: the background did not change.');
   await sleep(1500);
 };
 
-/** Components as Tools: show_incident must render the incident card with the id. */
+/** Components as Tools: show_incident must render the incident card with the id (FINDINGS.md #19). */
 export const runToolBasedAction: PageActionHandler = async (page, config, _root, ctx) => {
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   const card = page.locator('app-incident-card article').last();
-  const shown = await card.waitFor({ state: 'visible', timeout: 90000 }).then(() => true).catch(() => false);
+  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000 })).ui;
   await settle(page, msgCount, ctx);
   if (!shown) {
-    ctx.fail('show_incident never rendered the incident card.');
+    await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+    await finish(page, config, ctx, 'show_incident never rendered the incident card.');
     return;
   }
   const text = (await card.innerText().catch(() => '')) || '';
-  if (!/INC-4711/i.test(text)) ctx.fail(`The incident card rendered without the id: "${text.slice(0, 80)}"`);
   await glideTo(page, card, 2500);
+  await finish(page, config, ctx, /INC-4711/i.test(text) ? undefined : `The incident card rendered without the id: "${text.slice(0, 80)}"`);
 };
 
 /**
- * Tool Call Rendering: the weather card must show the city and the tool result. The page's
- * handler fetches /api/weather, which the page never provides: ng serve answers with index.html.
+ * Tool Call Rendering: the weather card must show the city and the tool result (FINDINGS.md #20).
+ * The page's handler fetches /api/weather, which the page never provides: ng serve answers with index.html.
  */
 export const runToolRenderingAction: PageActionHandler = async (page, config, _root, ctx) => {
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   const card = page.locator('app-weather-card article').last();
-  const shown = await card.waitFor({ state: 'visible', timeout: 90000 }).then(() => true).catch(() => false);
+  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000 })).ui;
   await settle(page, msgCount, ctx);
   if (!shown) {
-    mark('error');
-    ctx.fail('The weather card never reached "complete": getWeather did not render.');
+    await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+    await finish(page, config, ctx, 'The weather card never reached "complete": getWeather did not render.');
     return;
   }
   const result = ((await card.locator('p').innerText().catch(() => '')) || '').trim();

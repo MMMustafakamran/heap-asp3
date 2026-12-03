@@ -1,0 +1,42 @@
+{
+ "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+ "page": "gen-ui-tool-based",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, I'm on Components as Tools for Agent Spec with Angular, umm, reporting an issue here."
+  },
+  {
+   "at": "evidence",
+   "text": "So the page says nothing changes in your agent, the frontend just registers the component."
+  },
+  {
+   "at": "ide",
+   "text": "This is the app, I copied the incident card code in from the doc."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's try it out."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to show me an incident."
+  },
+  {
+   "at": "sent",
+   "text": "Hm, taking a sec."
+  },
+  {
+   "at": "result",
+   "text": "Yeah, no incident card at all, it just replies with plain text."
+  },
+  {
+   "at": "notepad",
+   "text": "Basically, the page says the card shows when the agent calls the tool, with no agent change. But the Agent Spec adapter drops the app's tools, so the agent never sees it. You'd need a client tool in the agent config, and the page doesn't say that."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, that needs looking at."
+  }
+ ]
+}

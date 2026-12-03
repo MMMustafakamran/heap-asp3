@@ -1,0 +1,9 @@
+{
+ "text": "Basically, the page says the card shows when the agent calls the tool, with no agent change. But the Agent Spec adapter drops the app's tools, so the agent never sees it. You'd need a client tool in the agent config, and the page doesn't say that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 16.254,
+ "file": "13d5b632e3afe82c3bf772a0ff904453.mp3",
+ "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+ "at": "notepad"
+}

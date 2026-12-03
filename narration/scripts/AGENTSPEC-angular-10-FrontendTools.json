@@ -1,0 +1,42 @@
+{
+ "clip": "AGENTSPEC-angular-10-FrontendTools",
+ "page": "frontend-tools",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Ok so this is the Frontend Tools page, Agent Spec on Angular, and there's a problem with it."
+  },
+  {
+   "at": "evidence",
+   "text": "The page says the agent can call code in the browser, umm, like this change background tool."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my project, the tool code is straight from the page."
+  },
+  {
+   "at": "demo",
+   "text": "Alright, let's run it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it for a sunset gradient background."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's thinking."
+  },
+  {
+   "at": "result",
+   "text": "And, uh, the background stays the same, the tool never runs, it just answers in text."
+  },
+  {
+   "at": "notepad",
+   "text": "So the page says the agent calls the tool and the background changes. It doesn't. The Agent Spec adapter drops the tools the app registers, and the page never shows the Agent Spec client tool you'd need."
+  },
+  {
+   "at": "+",
+   "text": "That's the one, could you have a look?"
+  }
+ ]
+}
