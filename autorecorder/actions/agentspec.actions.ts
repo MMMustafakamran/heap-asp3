@@ -167,6 +167,8 @@ const lastReply = async (page: Page, scope?: string) =>
 export const runFrontendToolsAction: PageActionHandler = async (page, config, _root, ctx) => {
   const host = page.locator('[data-testid="background-host"]').first();
   const before = await host.evaluate((el) => (el as HTMLElement).style.background).catch(() => '');
+  // The run can end before sendPrompt returns, so the run-end watch starts before the send.
+  const sinceT = Date.now();
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   const changedP = page
     .waitForFunction(
@@ -175,7 +177,7 @@ export const runFrontendToolsAction: PageActionHandler = async (page, config, _r
       { timeout: 90000 },
     )
     .then(() => true as const);
-  const changed = !!(await waitForUiOrRunEnd(page, changedP, { timeoutMs: 90000 })).ui;
+  const changed = !!(await waitForUiOrRunEnd(page, changedP, { timeoutMs: 90000, sinceT })).ui;
   await settle(page, msgCount, ctx);
   await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
   await finish(page, config, ctx, changed ? undefined : 'change_background never ran: the background did not change.');
@@ -184,9 +186,11 @@ export const runFrontendToolsAction: PageActionHandler = async (page, config, _r
 
 /** Components as Tools: show_incident must render the incident card with the id (FINDINGS.md #19). */
 export const runToolBasedAction: PageActionHandler = async (page, config, _root, ctx) => {
+  // The run can end before sendPrompt returns, so the run-end watch starts before the send.
+  const sinceT = Date.now();
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   const card = page.locator('app-incident-card article').last();
-  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000 })).ui;
+  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000, sinceT })).ui;
   await settle(page, msgCount, ctx);
   if (!shown) {
     await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
@@ -203,9 +207,11 @@ export const runToolBasedAction: PageActionHandler = async (page, config, _root,
  * The page's handler fetches /api/weather, which the page never provides: ng serve answers with index.html.
  */
 export const runToolRenderingAction: PageActionHandler = async (page, config, _root, ctx) => {
+  // The run can end before sendPrompt returns, so the run-end watch starts before the send.
+  const sinceT = Date.now();
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   const card = page.locator('app-weather-card article').last();
-  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000 })).ui;
+  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000, sinceT })).ui;
   await settle(page, msgCount, ctx);
   if (!shown) {
     await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
