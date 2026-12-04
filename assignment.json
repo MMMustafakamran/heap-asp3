@@ -263,9 +263,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-05-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/04716f96bdd14a4e84a50cbbc14b683d",
+     "loom": "https://www.loom.com/share/5443e8b787e049a29a585b2774471710",
      "narration": "narration/scripts/AGENTSPEC-angular-05-ClfHeadlessUi.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -606,9 +606,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-14-A2ui",
-     "loom": "https://www.loom.com/share/3b0b036046bf4691a188f1d03133e77a",
+     "loom": "https://www.loom.com/share/813dec17d6d64d8ead8835976738a0f7",
      "narration": "narration/scripts/AGENTSPEC-angular-14-A2ui.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -653,9 +653,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-15-McpApps",
-     "loom": "https://www.loom.com/share/6f05d688e5f94214a99867ff90d758b5",
+     "loom": "https://www.loom.com/share/1cf04b8f4df94083a9f65ec7c94f0155",
      "narration": "narration/scripts/AGENTSPEC-angular-15-McpApps.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -701,9 +701,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/b29b0a64ff78405c9e2984a5d5719a54",
+     "loom": "https://www.loom.com/share/54df84abd3d04f5b88102e1a63cb0469",
      "narration": "narration/scripts/AGENTSPEC-angular-16-OpenGenerativeUi.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -749,9 +749,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-17-SharedState",
-     "loom": "https://www.loom.com/share/beb40cfd6fc04ddfaa872d70d79e2c93",
+     "loom": "https://www.loom.com/share/ef00112f61244ea49aa17c2bb90b6df9",
      "narration": "narration/scripts/AGENTSPEC-angular-17-SharedState.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -797,9 +797,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-18-AgentReadonly",
-     "loom": "https://www.loom.com/share/3275dd8b94ad4be0a178a797d9461530",
+     "loom": "https://www.loom.com/share/2a7993789b0a4adc8cb9680302b64112",
      "narration": "narration/scripts/AGENTSPEC-angular-18-AgentReadonly.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -845,9 +845,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-19-HitlOverview",
-     "loom": "https://www.loom.com/share/6bcc244018754c80a8c2e8f1c40a217e",
+     "loom": "https://www.loom.com/share/8dcd8eb3a97c46bd9a5c1b61b83d796a",
      "narration": "narration/scripts/AGENTSPEC-angular-19-HitlOverview.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -893,9 +893,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-20-UseInterrupt",
-     "loom": "https://www.loom.com/share/b1b03f3291534b479f47697587ed9539",
+     "loom": "https://www.loom.com/share/bc79263d557d4770b0e43d73016c78cf",
      "narration": "narration/scripts/AGENTSPEC-angular-20-UseInterrupt.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -945,9 +945,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/8f49b398e1a441f7aeeef44103e393ff",
+     "loom": "https://www.loom.com/share/102977f6851c4bec84f4f162767e001e",
      "narration": "narration/scripts/AGENTSPEC-angular-21-HeadlessInterrupts.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "finding": {
@@ -1000,8 +1000,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-22-WebMcp",
-     "loom": "https://www.loom.com/share/6e949e2666a148a6ae686dfd0778e079",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/6b46782941184eef93ef82d74ef5ae71",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/AGENTSPEC-angular-22-WebMcp.json"
     }
    ],
