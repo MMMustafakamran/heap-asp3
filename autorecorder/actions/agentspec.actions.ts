@@ -534,9 +534,12 @@ export const runAgentReadonlyAction: PageActionHandler = async (page, config, _r
 
 /** HITL Overview: approval card appears in chat, Approve, the run continues. */
 export const runHitlPageAction: PageActionHandler = async (page, config, _root, ctx) => {
+  // The run can end before sendPrompt returns, so the run-end watch starts before the send
+  // (without it the take froze ~90 s on a run that had already answered in text).
+  const sinceT = Date.now();
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   const card = page.locator('app-approval-card').last();
-  const shown = await card.waitFor({ state: 'visible', timeout: 90000 }).then(() => true).catch(() => false);
+  const shown = !!(await waitForUiOrRunEnd(page, card, { timeoutMs: 90000, sinceT })).ui;
   let resumed = false;
   let decisionLost = '';
   if (shown) {
