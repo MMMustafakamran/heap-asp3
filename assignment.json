@@ -439,8 +439,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/c202a9b31321487c9b8cb465e62b19d7",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/81b7402fb6ea488ebd0b322cfbaf457d",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/AGENTSPEC-angular-10-FrontendTools.json"
     }
    ],
@@ -510,8 +510,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-12-GenUiToolBased",
-     "loom": "https://www.loom.com/share/1c1cd2e5e38c4d40aef2ab12ce53b01b",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/d79440e43c3746e79652d9cdcb0b4cb8",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/AGENTSPEC-angular-12-GenUiToolBased.json"
     }
    ],
@@ -558,8 +558,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/bd1562a2b9c846db9cbdd92afacd76a6",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/64f28b7e3be145ea9852f115f148554c",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/AGENTSPEC-angular-13-GenUiToolRendering.json"
     }
    ],
@@ -893,7 +893,7 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-20-UseInterrupt",
-     "loom": "https://www.loom.com/share/b9f0bf64b3e94766967ccc083a9f6993",
+     "loom": "https://www.loom.com/share/b1b03f3291534b479f47697587ed9539",
      "narration": "narration/scripts/AGENTSPEC-angular-20-UseInterrupt.json",
      "filmed": "2026-12-03"
     }
@@ -945,7 +945,7 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/7ab568c75d7f4010ad00628e87f09402",
+     "loom": "https://www.loom.com/share/8f49b398e1a441f7aeeef44103e393ff",
      "narration": "narration/scripts/AGENTSPEC-angular-21-HeadlessInterrupts.json",
      "filmed": "2026-12-03"
     }
@@ -998,7 +998,7 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-22-WebMcp",
-     "loom": "https://www.loom.com/share/4748df12598342f2a660f571522fecac",
+     "loom": "https://www.loom.com/share/6e949e2666a148a6ae686dfd0778e079",
      "filmed": "2026-12-03",
      "narration": "narration/scripts/AGENTSPEC-angular-22-WebMcp.json"
     }
