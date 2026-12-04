@@ -27,14 +27,14 @@
   "/angular/agent-spec/headless-threads": [],
   "/angular/agent-spec/generative-ui/tool-based": [],
   "/angular/agent-spec/generative-ui/tool-rendering": [],
-  "/angular/agent-spec/shared-state": [],
-  "/angular/agent-spec/shared-state/agent-readonly": [],
-  "/angular/agent-spec/generative-ui/a2ui": [],
   "/angular/agent-spec/generative-ui/mcp-apps": [],
   "/angular/agent-spec/generative-ui/open-generative-ui": [],
+  "/angular/agent-spec/shared-state": [],
+  "/angular/agent-spec/shared-state/agent-readonly": [],
   "/angular/agent-spec/human-in-the-loop": [],
   "/angular/agent-spec/human-in-the-loop/useInterrupt": [],
   "/angular/agent-spec/human-in-the-loop/headless": [],
+  "/angular/agent-spec/generative-ui/a2ui": [],
   "/angular/agent-spec/langgraph": [
    "/angular/agent-spec/frontend-tools",
    "/angular/agent-spec/quickstart"
@@ -43,8 +43,8 @@
    "/angular/agent-spec/frontend-tools",
    "/angular/agent-spec/quickstart"
   ],
-  "/angular/agent-spec/telemetry": [],
   "/angular/agent-spec/community-frameworks": [],
+  "/angular/agent-spec/telemetry": [],
   "/angular/agent-spec/build-with-agents": []
  }
 }

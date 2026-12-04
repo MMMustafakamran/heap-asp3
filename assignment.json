@@ -981,7 +981,9 @@
    "status": "❌",
    "findings": [
     21,
-    18
+    18,
+    22,
+    23
    ],
    "block": null,
    "review": {
@@ -1007,7 +1009,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "The same handler then works for your CopilotKit agent and for WebMCP-aware browser agents.",
+      "text": "The same handler runs for your agent and for browser agents.",
       "caption": "Agent Spec never gets searchOrders (FINDINGS.md #21)"
      }
     ],
